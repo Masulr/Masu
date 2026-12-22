@@ -17,6 +17,7 @@ const featured = [
   ["Art & rare objects","Antiques, artworks, collections and unique pieces","06"]
 ];
 export default function HomePage() {
+  const { t } = useLanguage();
   return <main>
     <header className="site-header">
       <Link href="/" className="brand" aria-label="MASU home">MASU<span>.</span></Link>
