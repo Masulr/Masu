@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { LanguageSwitcher, useLanguage } from "../components/language-provider";
 const highlights = [
   ["01","Discover","Explore a universe of goods, services, property and business opportunities."],
   ["02","Compare","Find the right category, market and type of offer in one public directory."],
@@ -17,15 +20,15 @@ export default function HomePage() {
   return <main>
     <header className="site-header">
       <Link href="/" className="brand" aria-label="MASU home">MASU<span>.</span></Link>
-      <nav className="main-nav" aria-label="Main navigation"><Link href="#vision">Vision</Link><Link href="/categories">All categories</Link><Link href="#global">Global platform</Link><Link href="#about">About</Link></nav>
-      <Link className="header-cta" href="/categories">Explore directory <span>↗</span></Link>
+      <nav className="main-nav" aria-label="Main navigation"><Link href="#vision">{t("vision")}</Link><Link href="/categories">{t("categories")}</Link><Link href="#global">{t("global")}</Link><Link href="#about">{t("about")}</Link></nav>
+      <div className="header-tools"><LanguageSwitcher/><Link className="header-cta" href="/categories">{t("explore")} <span>↗</span></Link></div>
     </header>
     <section className="lux-hero">
       <div className="lux-hero-copy">
         <p className="eyebrow"><span className="eyebrow-dot"/> GLOBAL UNIVERSAL MARKETPLACE</p>
         <h1>Everything.<br/><em>Everywhere.</em><br/>One marketplace.</h1>
         <p className="lux-lead">From everyday personal belongings to entire factories. MASU is a vision for a universal marketplace connecting people, products, services and business opportunities across borders.</p>
-        <div className="hero-actions"><Link className="button button-dark" href="/categories">Explore all categories <span>↗</span></Link><Link className="text-link" href="#vision">Discover the vision <span>↓</span></Link></div>
+        <div className="hero-actions"><Link className="button button-dark" href="/categories">{t("exploreAll")} <span>↗</span></Link><Link className="text-link" href="#vision">{t("discover")} <span>↓</span></Link></div>
         <p className="public-note"><span/> OPEN DIRECTORY · NO REGISTRATION REQUIRED TO EXPLORE</p>
       </div>
       <div className="lux-hero-visual" aria-label="Abstract architectural sculpture representing global connection">
