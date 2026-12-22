@@ -2,22 +2,19 @@
 
 import Link from "next/link";
 import { LanguageSwitcher, useLanguage } from "../components/language-provider";
-const highlights = [
-  ["01","Discover","Explore a universe of goods, services, property and business opportunities."],
-  ["02","Compare","Find the right category, market and type of offer in one public directory."],
-  ["03","Connect","Bring individuals, retailers, manufacturers and enterprises into one ecosystem."],
-  ["04","Go global","A platform concept designed for local discovery and international trade."]
-];
-const featured = [
-  ["Real estate","Homes, land, offices, hotels and industrial property","01"],
-  ["Vehicles & mobility","Cars, motorcycles, fleets, boats and aircraft","02"],
-  ["Factories & industry","Factories, production lines and complete enterprises","03"],
-  ["Machinery & equipment","Industrial, construction, agricultural and specialist equipment","04"],
-  ["Everyday marketplace","Electronics, fashion, home, sport, hobbies and more","05"],
-  ["Art & rare objects","Antiques, artworks, collections and unique pieces","06"]
-];
+const homeCopy: Record<string, { highlights: string[][]; featured: string[][]; to: string }> = {
+  en:{to:"to",highlights:[["Discover","Explore a universe of goods, services, property and business opportunities."],["Compare","Find the right category, market and type of offer in one public directory."],["Connect","Bring individuals, retailers, manufacturers and enterprises into one ecosystem."],["Go global","A platform concept designed for local discovery and international trade."]],featured:[["Real estate","Homes, land, offices, hotels and industrial property"],["Vehicles & mobility","Cars, motorcycles, fleets, boats and aircraft"],["Factories & industry","Factories, production lines and complete enterprises"],["Machinery & equipment","Industrial, construction, agricultural and specialist equipment"],["Everyday marketplace","Electronics, fashion, home, sport, hobbies and more"],["Art & rare objects","Antiques, artworks, collections and unique pieces"]]},
+  ru:{to:"до",highlights:[["Находите","Открывайте товары, услуги, недвижимость и деловые возможности."],["Сравнивайте","Выбирайте категории, рынки и предложения в едином каталоге."],["Объединяйтесь","Соединяем частных лиц, магазины, производителей и компании."],["Выходите в мир","Концепция платформы для локального поиска и международной торговли."]],featured:[["Недвижимость","Дома, участки, офисы, отели и промышленные объекты"],["Транспорт","Автомобили, мотоциклы, автопарки, суда и самолёты"],["Заводы и промышленность","Заводы, производственные линии и предприятия"],["Техника и оборудование","Промышленное, строительное, сельскохозяйственное оборудование"],["Повседневные товары","Электроника, одежда, товары для дома, спорт и хобби"],["Искусство и редкости","Антиквариат, произведения искусства и коллекции"]]},
+  ar:{to:"إلى",highlights:[["اكتشف","استكشف عالمًا من السلع والخدمات والعقارات وفرص الأعمال."],["قارن","اعثر على الفئة والسوق ونوع العرض المناسب في دليل واحد."],["تواصل","اجمع الأفراد والمتاجر والمصنعين والشركات في منظومة واحدة."],["انطلق عالميًا","رؤية لمنصة تدعم الاكتشاف المحلي والتجارة الدولية."]],featured:[["العقارات","المنازل والأراضي والمكاتب والفنادق والعقارات الصناعية"],["المركبات والتنقل","السيارات والدراجات والأساطيل والقوارب والطائرات"],["المصانع والصناعة","المصانع وخطوط الإنتاج والمنشآت المتكاملة"],["الآلات والمعدات","معدات الصناعة والبناء والزراعة والمعدات المتخصصة"],["السوق اليومي","الإلكترونيات والأزياء والمنزل والرياضة والهوايات"],["الفن والمقتنيات النادرة","التحف والأعمال الفنية والمجموعات الفريدة"]]},
+  zh:{to:"迈向",highlights:[["发现","探索商品、服务、房地产和商业机会的广阔世界。"],["比较","在一个公开目录中查找合适的类别、市场和报价类型。"],["连接","让个人、零售商、制造商和企业汇聚于同一生态。"],["走向全球","面向本地发现与国际贸易的平台构想。"]],featured:[["房地产","住宅、土地、办公室、酒店和工业地产"],["车辆与出行","汽车、摩托车、车队、船舶和飞机"],["工厂与工业","工厂、生产线和完整企业"],["机械与设备","工业、建筑、农业及专业设备"],["日常市场","电子产品、时尚、家居、运动和爱好用品"],["艺术与珍品","古董、艺术品、收藏品和独特物件"]]},
+  es:{to:"hasta",highlights:[["Descubrir","Explora bienes, servicios, propiedades y oportunidades comerciales."],["Comparar","Encuentra categorías, mercados y tipos de oferta en un directorio."],["Conectar","Reúne a particulares, comercios, fabricantes y empresas."],["Globalizar","Un concepto pensado para el descubrimiento local y el comercio internacional."]],featured:[["Inmobiliaria","Viviendas, terrenos, oficinas, hoteles e inmuebles industriales"],["Vehículos y movilidad","Coches, motos, flotas, barcos y aeronaves"],["Fábricas e industria","Fábricas, líneas de producción y empresas completas"],["Maquinaria y equipos","Equipos industriales, agrícolas, de construcción y especializados"],["Mercado cotidiano","Electrónica, moda, hogar, deporte y aficiones"],["Arte y objetos raros","Antigüedades, obras de arte y colecciones"]]},
+  fr:{to:"à",highlights:[["Découvrir","Explorez les biens, services, propriétés et opportunités commerciales."],["Comparer","Trouvez catégories, marchés et types d’offres dans un seul répertoire."],["Connecter","Réunissez particuliers, commerçants, fabricants et entreprises."],["Voir mondial","Un concept conçu pour la découverte locale et le commerce international."]],featured:[["Immobilier","Maisons, terrains, bureaux, hôtels et immobilier industriel"],["Véhicules et mobilité","Voitures, motos, flottes, bateaux et avions"],["Usines et industrie","Usines, lignes de production et entreprises complètes"],["Machines et équipements","Équipements industriels, agricoles, de construction et spécialisés"],["Marché du quotidien","Électronique, mode, maison, sport et loisirs"],["Art et objets rares","Antiquités, œuvres d’art et collections"]]},
+  de:{to:"bis",highlights:[["Entdecken","Entdecken Sie Waren, Dienstleistungen, Immobilien und Geschäftschancen."],["Vergleichen","Finden Sie Kategorien, Märkte und Angebotsarten in einem Verzeichnis."],["Verbinden","Bringen Sie Privatpersonen, Händler, Hersteller und Unternehmen zusammen."],["Global denken","Ein Plattformkonzept für lokale Suche und internationalen Handel."]],featured:[["Immobilien","Häuser, Grundstücke, Büros, Hotels und Industrieimmobilien"],["Fahrzeuge & Mobilität","Autos, Motorräder, Fuhrparks, Boote und Flugzeuge"],["Fabriken & Industrie","Fabriken, Produktionslinien und ganze Unternehmen"],["Maschinen & Ausrüstung","Industrie-, Bau-, Landwirtschafts- und Spezialgeräte"],["Alltagsmarkt","Elektronik, Mode, Wohnen, Sport und Hobbys"],["Kunst & Raritäten","Antiquitäten, Kunstwerke und Sammlungen"]]},
+  tr:{to:"kadar",highlights:[["Keşfet","Ürünleri, hizmetleri, gayrimenkulleri ve iş fırsatlarını keşfedin."],["Karşılaştır","Tek bir açık katalogda doğru kategoriyi, pazarı ve teklif türünü bulun."],["Bağlan","Bireyleri, perakendecileri, üreticileri ve işletmeleri bir araya getirin."],["Küreselleş","Yerel keşif ve uluslararası ticaret için tasarlanan platform vizyonu."]],featured:[["Gayrimenkul","Evler, arsalar, ofisler, oteller ve sanayi mülkleri"],["Araçlar ve ulaşım","Otomobiller, motosikletler, filolar, tekneler ve uçaklar"],["Fabrikalar ve sanayi","Fabrikalar, üretim hatları ve komple işletmeler"],["Makine ve ekipman","Sanayi, inşaat, tarım ve özel amaçlı ekipmanlar"],["Günlük pazar","Elektronik, moda, ev, spor ve hobi ürünleri"],["Sanat ve nadir objeler","Antikalar, sanat eserleri ve koleksiyonlar"]]}
+};
 export default function HomePage() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const copy = homeCopy[language] ?? homeCopy.en;
   return <main>
     <header className="site-header">
       <Link href="/" className="brand" aria-label="MASU home">MASU<span>.</span></Link>
@@ -41,16 +38,16 @@ export default function HomePage() {
     <section className="lux-marquee"><span>EVERYTHING <i>✳</i> EVERYWHERE <i>✳</i> ONE MARKETPLACE <i>✳</i> EVERYTHING <i>✳</i> EVERYWHERE <i>✳</i> ONE MARKETPLACE</span></section>
     <section className="lux-section" id="vision">
       <div className="lux-section-head"><div><p className="eyebrow">{t("visionEyebrow")}</p><h2>{t("visionTitle")}<br/><em>{t("visionSub")}</em></h2></div><p>{t("visionBody")}</p></div>
-      <div className="lux-highlight-grid">{highlights.map(([n,t,d])=><article key={n}><span>{n} / PRINCIPLE</span><h3>{t}</h3><p>{d}</p></article>)}</div>
+      <div className="lux-highlight-grid">{copy.highlights.map(([heading,description],i)=><article key={i}><span>{String(i+1).padStart(2,"0")} / {t("principles")}</span><h3>{heading}</h3><p>{description}</p></article>)}</div>
     </section>
     <section className="lux-categories" id="categories">
       <div className="lux-section lux-category-inner"><div className="lux-section-head"><div><p className="eyebrow">{t("categoriesEyebrow")}</p><h2>{t("categoriesTitle")}<br/><em>{t("categoriesSub")}</em></h2></div><p>{t("categoriesBody")}</p></div>
-      <div className="lux-featured-grid">{featured.map(([name,desc,n])=><Link className="lux-featured-card" href="/categories" key={n}><span>{n} / CATEGORY</span><div><h3>{name}</h3><p>{desc}</p></div><b>↗</b></Link>)}</div>
+      <div className="lux-featured-grid">{copy.featured.map(([name,desc],i)=><Link className="lux-featured-card" href="/categories" key={i}><span>{String(i+1).padStart(2,"0")} / {t("category")}</span><div><h3>{name}</h3><p>{desc}</p></div><b>↗</b></Link>)}</div>
       <Link href="/categories" className="directory-text-link">{t("viewDirectory")} <span>↗</span></Link></div>
     </section>
     <section className="lux-global" id="global"><div className="lux-global-art"><div className="global-orbit one"/><div className="global-orbit two"/><div className="global-core">M<span>.</span></div><i className="global-node node-one"/><i className="global-node node-two"/><i className="global-node node-three"/></div><div className="lux-global-copy"><p className="eyebrow">{t("globalEyebrow")}</p><h2>{t("globalTitle")}<br/><em>{t("globalSub")}</em></h2><p>{t("globalBody")}</p><div className="lux-pills"><span>C2C</span><span>B2C</span><span>B2B</span><span>C2B</span></div></div></section>
-    <section className="lux-section lux-about" id="about"><div><p className="eyebrow">{t("aboutEyebrow")}</p><h2>{t("aboutTitle")}<br/>to {t("aboutSub")}</h2></div><div><p>{t("aboutBody")}</p><p className="lux-fineprint">{t("roadmap")}</p></div></section>
+    <section className="lux-section lux-about" id="about"><div><p className="eyebrow">{t("aboutEyebrow")}</p><h2>{t("aboutTitle")}<br/>{copy.to} {t("aboutSub")}</h2></div><div><p>{t("aboutBody")}</p><p className="lux-fineprint">{t("roadmap")}</p></div></section>
     <section className="lux-cta"><p className="eyebrow">{t("ctaEyebrow")}</p><h2>{t("ctaTitle")}<br/><em>{t("ctaSub")}</em></h2><p>{t("ctaBody")}</p><Link className="button button-light" href="/categories">{t("ctaButton")} <span>↗</span></Link></section>
-    <footer className="lux-footer"><Link href="/" className="brand">MASU<span>.</span></Link><span>GLOBAL UNIVERSAL MARKETPLACE</span><span>© {new Date().getFullYear()} MASU</span></footer>
+    <footer className="lux-footer"><Link href="/" className="brand">MASU<span>.</span></Link><span>{t("globalTag")}</span><span>© {new Date().getFullYear()} MASU</span></footer>
   </main>;
 }
