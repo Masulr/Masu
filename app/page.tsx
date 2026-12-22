@@ -17,7 +17,7 @@ export default function HomePage() {
   return <main>
     <header className="site-header">
       <Link href="/" className="brand" aria-label="MASU home">MASU<span>.</span></Link>
-      <nav className="main-nav" aria-label="Main navigation"><a href="#vision">Vision</Link><Link href="/categories">All categories</Link><a href="#global">Global platform</Link><a href="#about">About</Link></nav>
+      <nav className="main-nav" aria-label="Main navigation"><Link href="#vision">Vision</Link><Link href="/categories">All categories</Link><Link href="#global">Global platform</Link><Link href="#about">About</Link></nav>
       <Link className="header-cta" href="/categories">Explore directory <span>↗</span></Link>
     </header>
     <section className="lux-hero">
@@ -25,7 +25,7 @@ export default function HomePage() {
         <p className="eyebrow"><span className="eyebrow-dot"/> GLOBAL UNIVERSAL MARKETPLACE</p>
         <h1>Everything.<br/><em>Everywhere.</em><br/>One marketplace.</h1>
         <p className="lux-lead">From everyday personal belongings to entire factories. MASU is a vision for a universal marketplace connecting people, products, services and business opportunities across borders.</p>
-        <div className="hero-actions"><Link className="button button-dark" href="/categories">Explore all categories <span>↗</span></Link><a className="text-link" href="#vision">Discover the vision <span>↓</span></Link></div>
+        <div className="hero-actions"><Link className="button button-dark" href="/categories">Explore all categories <span>↗</span></Link><Link className="text-link" href="#vision">Discover the vision <span>↓</span></Link></div>
         <p className="public-note"><span/> OPEN DIRECTORY · NO REGISTRATION REQUIRED TO EXPLORE</p>
       </div>
       <div className="lux-hero-visual" aria-label="Abstract architectural sculpture representing global connection">
@@ -46,7 +46,7 @@ export default function HomePage() {
     </section>
     <section className="lux-global" id="global"><div className="lux-global-art"><div className="global-orbit one"/><div className="global-orbit two"/><div className="global-core">M<span>.</span></div><i className="global-node node-one"/><i className="global-node node-two"/><i className="global-node node-three"/></div><div className="lux-global-copy"><p className="eyebrow">DESIGNED FOR A GLOBAL FUTURE</p><h2>Local markets.<br/><em>Worldwide vision.</em></h2><p>MASU is conceived for domestic and international discovery, multiple languages and currencies, and a broad range of participants — individuals, retailers, manufacturers, dealers and companies.</p><div className="lux-pills"><span>C2C</span><span>B2C</span><span>B2B</span><span>C2B</span></div></div></section>
     <section className="lux-section lux-about" id="about"><div><p className="eyebrow">ABOUT MASU</p><h2>From the everyday<br/>to the <em>extraordinary.</em></h2></div><div><p>MASU — Global Universal Marketplace — is a platform concept built around one ambitious idea: create a place where almost every lawful category of goods, property, services and commercial assets can be discovered.</p><p className="lux-fineprint">The public website presents the MASU concept and proposed roadmap. Marketplace transactions, user accounts, listings and other services are not represented as currently operational.</p></div></section>
-    <section className="lux-cta"><p className="eyebrow">THE BIGGER PICTURE</p><h2>Everything that can be<br/><em>lawfully exchanged.</em></h2><p>Category availability and trading rules would follow the laws and licensing requirements of each country.</p><a className="button button-light" href="/categories">Explore the category universe <span>↗</span></Link></section>
+    <section className="lux-cta"><p className="eyebrow">THE BIGGER PICTURE</p><h2>Everything that can be<br/><em>lawfully exchanged.</em></h2><p>Category availability and trading rules would follow the laws and licensing requirements of each country.</p><Link className="button button-light" href="/categories">Explore the category universe <span>↗</span></Link></section>
     <footer className="lux-footer"><Link href="/" className="brand">MASU<span>.</span></Link><span>GLOBAL UNIVERSAL MARKETPLACE</span><span>© {new Date().getFullYear()} MASU</span></footer>
   </main>;
 }
