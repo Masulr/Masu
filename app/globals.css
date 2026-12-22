@@ -311,3 +311,26 @@ body{background:#fff;color:#111318;font-family:-apple-system,BlinkMacSystemFont,
  .directory-legal{padding:54px 22px}
  .lux-footer{gap:12px;flex-wrap:wrap}
 }
+
+
+/* Directory usability controls */
+.directory-list-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:28px}
+.directory-list-heading>div:first-child{min-width:0}
+.directory-total{margin-top:10px;color:#7a828d;font-size:12px}
+.directory-list-actions{display:flex;align-items:flex-end;gap:18px}
+.directory-list-actions>p{max-width:390px;margin:0;color:#707782;font-size:13px;line-height:1.55}
+.directory-expand-all,.directory-clear{border:1px solid #d9dde2;border-radius:999px;background:#fff;color:#252b33;padding:10px 15px;font-size:12px;white-space:nowrap;transition:background .2s,border-color .2s}
+.directory-expand-all:hover,.directory-clear:hover{background:#f2f4f6;border-color:#aeb5bd}
+.directory-search{display:flex;align-items:center;gap:12px;padding:0 16px}
+.directory-search input{flex:1;min-width:0;border:0;outline:0;background:transparent}
+.directory-search kbd{font-size:11px;white-space:nowrap}
+.directory-clear{padding:7px 11px;font-size:11px}
+@media(max-width:760px){
+ .directory-list-heading{align-items:flex-start;flex-direction:column;gap:14px}
+ .directory-list-actions{width:100%;align-items:center;justify-content:space-between;gap:12px}
+ .directory-list-actions>p{font-size:12px}
+ .directory-expand-all{padding:9px 12px}
+ .directory-search{gap:8px;padding:0 11px}
+ .directory-search kbd{font-size:10px}
+ .directory-clear{padding:7px 9px}
+}
