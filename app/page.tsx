@@ -29,11 +29,6 @@ export default function HomePage() {
         <div className="hero-actions"><Link className="button button-dark" href="/categories">{t("exploreAll")} <span>↗</span></Link><Link className="text-link" href="#vision">{t("discover")} <span>↓</span></Link></div>
         <p className="public-note"><span/> {t("publicNote")}</p>
       </div>
-      <div className="lux-hero-visual" aria-label="Abstract architectural sculpture representing global connection">
-        <div className="lux-visual-glow"/><div className="lux-arc lux-arc-a"/><div className="lux-arc lux-arc-b"/>
-        <div className="lux-monolith"><div className="monolith-face"/><div className="monolith-edge"/></div>
-        <div className="lux-orbit-label">MASU / GLOBAL EXCHANGE</div><div className="lux-visual-index">01 — 04</div>
-      </div>
     </section>
     <section className="lux-marquee"><span>EVERYTHING <i>✳</i> EVERYWHERE <i>✳</i> ONE MARKETPLACE <i>✳</i> EVERYTHING <i>✳</i> EVERYWHERE <i>✳</i> ONE MARKETPLACE</span></section>
     <section className="lux-section" id="vision">
