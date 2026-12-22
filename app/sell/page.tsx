@@ -1,10 +1,6 @@
 "use client";
 import Link from "next/link";
 import { LanguageSwitcher, useLanguage } from "../../components/language-provider";
-export const metadata = {
-  title: "For sellers — MASU",
-  description: "Learn about the planned seller experience on the MASU global marketplace.",
-};
 export default function SellPage() {
   const { t } = useLanguage();
   return <main className="directory-page">
