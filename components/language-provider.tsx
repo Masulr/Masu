@@ -28,6 +28,10 @@ const messages: Record<LanguageCode, Record<string, string>> = {
 
 const pageMessages: Record<LanguageCode, Record<string, string>> = {
   "en": {
+    "allCategories": "All 11 categories",
+    "collapseAll": "Collapse all",
+    "clearSearch": "Clear search",
+    "subcategoriesTotal": "subcategories in total",
     "navListings": "Listings",
     "navSell": "For sellers",
     "catEyebrow": "THE MASU CATEGORY UNIVERSE",
@@ -108,6 +112,10 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "GLOBAL UNIVERSAL MARKETPLACE"
   },
   "ru": {
+    "allCategories": "Все 11 категорий",
+    "collapseAll": "Свернуть все",
+    "clearSearch": "Очистить поиск",
+    "subcategoriesTotal": "подкатегорий всего",
     "navListings": "Объявления",
     "navSell": "Продавцам",
     "catEyebrow": "ВСЕЛЕННАЯ КАТЕГОРИЙ MASU",
@@ -188,6 +196,10 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "ГЛОБАЛЬНАЯ УНИВЕРСАЛЬНАЯ ТОРГОВАЯ ПЛОЩАДКА"
   },
   "ar": {
+    "allCategories": "جميع الفئات الـ 11",
+    "collapseAll": "طي الكل",
+    "clearSearch": "مسح البحث",
+    "subcategoriesTotal": "فئة فرعية إجمالاً",
     "navListings": "الإعلانات",
     "navSell": "للبائعين",
     "catEyebrow": "عالم فئات MASU",
@@ -268,6 +280,10 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "السوق العالمي الشامل"
   },
   "zh": {
+    "allCategories": "全部 11 个类别",
+    "collapseAll": "全部收起",
+    "clearSearch": "清除搜索",
+    "subcategoriesTotal": "个子类别",
     "navListings": "商品信息",
     "navSell": "面向卖家",
     "catEyebrow": "MASU 类别全景",
@@ -348,6 +364,10 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "全球综合市场"
   },
   "es": {
+    "allCategories": "Las 11 categorías",
+    "collapseAll": "Contraer todo",
+    "clearSearch": "Borrar búsqueda",
+    "subcategoriesTotal": "subcategorías en total",
     "navListings": "Anuncios",
     "navSell": "Para vendedores",
     "catEyebrow": "UNIVERSO DE CATEGORÍAS MASU",
@@ -428,6 +448,10 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "MERCADO UNIVERSAL GLOBAL"
   },
   "fr": {
+    "allCategories": "Les 11 catégories",
+    "collapseAll": "Tout réduire",
+    "clearSearch": "Effacer la recherche",
+    "subcategoriesTotal": "sous-catégories au total",
     "navListings": "Annonces",
     "navSell": "Pour les vendeurs",
     "catEyebrow": "UNIVERS DES CATÉGORIES MASU",
@@ -508,6 +532,10 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "PLACE DE MARCHÉ UNIVERSELLE MONDIALE"
   },
   "de": {
+    "allCategories": "Alle 11 Kategorien",
+    "collapseAll": "Alle einklappen",
+    "clearSearch": "Suche löschen",
+    "subcategoriesTotal": "Unterkategorien insgesamt",
     "navListings": "Angebote",
     "navSell": "Für Verkäufer",
     "catEyebrow": "DAS MASU-KATEGORIENUNIVERSUM",
@@ -588,6 +616,10 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "GLOBALER UNIVERSALMARKTPLATZ"
   },
   "tr": {
+    "allCategories": "11 kategorinin tümü",
+    "collapseAll": "Tümünü daralt",
+    "clearSearch": "Aramayı temizle",
+    "subcategoriesTotal": "toplam alt kategori",
     "navListings": "İlanlar",
     "navSell": "Satıcılar için",
     "catEyebrow": "MASU KATEGORİ EVRENİ",
