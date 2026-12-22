@@ -33,6 +33,7 @@ const groups = [
 ];
 const tradeTypes = ["For sale","Wanted / buying","For rent / lease","Exchange / barter","New","Used / pre-owned","Private seller","Company","Manufacturer","Dealer"];
 export default function CategoriesPage() {
+  const { t } = useLanguage();
   const [query,setQuery] = useState("");
   const [expanded,setExpanded] = useState<number[]>([]);
   const filtered = useMemo(() => {
