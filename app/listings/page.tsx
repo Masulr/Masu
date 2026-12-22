@@ -1,10 +1,12 @@
+"use client";
 import Link from "next/link";
-import { LanguageSwitcher } from "../../components/language-provider";
+import { LanguageSwitcher, useLanguage } from "../../components/language-provider";
 export default function ListingsPage() {
+  const { t } = useLanguage();
   return <main className="directory-page">
-    <header className="site-header"><Link href="/" className="brand">MASU<span>.</span></Link><nav className="main-nav"><Link href="/#vision">Vision</Link><Link href="/categories">All categories</Link><Link href="/#global">Global platform</Link></nav><div className="header-tools"><LanguageSwitcher/><Link href="/categories" className="header-cta">Browse directory <span>↗</span></Link></div></header>
-    <section className="directory-hero"><p className="eyebrow">MASU MARKETPLACE CONCEPT</p><h1>Discovery starts<br/><em>with an open door.</em></h1><p>You can explore the MASU concept and its full category directory without registering or signing in.</p><div className="directory-stats"><span><b>Public</b> browsing</span><span><b>No account</b> required</span><span><b>Global</b> category vision</span></div><Link href="/categories" className="button button-dark">Explore all categories <span>↗</span></Link></section>
-    <section className="directory-legal"><p className="eyebrow">LIVE LISTINGS — ROADMAP</p><h2>The marketplace is<br/><em>being prepared.</em></h2><p>MASU is currently presented as a public concept website. Live product listings, seller submissions, accounts, messaging, payments and transactions are not yet available. This page does not display sample offers as if they were real listings.</p><p className="directory-disclaimer">No registration is needed to view the public MASU website or browse the category directory. Account features, if introduced later, will be separate from public browsing.</p><Link href="/categories" className="directory-text-link">Return to the category directory <span>↗</span></Link></section>
-    <footer className="lux-footer"><Link href="/" className="brand">MASU<span>.</span></Link><span>GLOBAL UNIVERSAL MARKETPLACE</span><span>© {new Date().getFullYear()} MASU</span></footer>
+    <header className="site-header"><Link href="/" className="brand">MASU<span>.</span></Link><nav className="main-nav"><Link href="/#vision">{t("vision")}</Link><Link href="/categories">{t("categories")}</Link><Link href="/#global">{t("global")}</Link></nav><div className="header-tools"><LanguageSwitcher/><Link href="/categories" className="header-cta">{t("browse")} <span>↗</span></Link></div></header>
+    <section className="directory-hero"><p className="eyebrow">{t("listEyebrow")}</p><h1>{t("listTitle")}<br/><em>{t("listTitle2")}</em></h1><p>{t("listIntro")}</p><div className="directory-stats"><span><b>{t("public")}</b> {t("browsing")}</span><span><b>{t("noAccount")}</b> {t("required")}</span><span><b>{t("global")}</b> {t("categoryVision")}</span></div><Link href="/categories" className="button button-dark">{t("exploreAll")} <span>↗</span></Link></section>
+    <section className="directory-legal"><p className="eyebrow">{t("liveEyebrow")}</p><h2>{t("liveTitle")}<br/><em>{t("liveTitle2")}</em></h2><p>{t("liveText")}</p><p className="directory-disclaimer">{t("listDisclaimer")}</p><Link href="/categories" className="directory-text-link">{t("returnDirectory")} <span>↗</span></Link></section>
+    <footer className="lux-footer"><Link href="/" className="brand">MASU<span>.</span></Link><span>{t("globalTag")}</span><span>© {new Date().getFullYear()} MASU</span></footer>
   </main>;
 }
