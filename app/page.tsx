@@ -26,11 +26,11 @@ export default function HomePage() {
     </header>
     <section className="lux-hero">
       <div className="lux-hero-copy">
-        <p className="eyebrow"><span className="eyebrow-dot"/> GLOBAL UNIVERSAL MARKETPLACE</p>
+        <p className="eyebrow"><span className="eyebrow-dot"/> {t("tagline")}</p>
         <h1>Everything.<br/><em>Everywhere.</em><br/>One marketplace.</h1>
-        <p className="lux-lead">From everyday personal belongings to entire factories. MASU is a vision for a universal marketplace connecting people, products, services and business opportunities across borders.</p>
+        <p className="lux-lead">{t("heroLead")}</p>
         <div className="hero-actions"><Link className="button button-dark" href="/categories">{t("exploreAll")} <span>↗</span></Link><Link className="text-link" href="#vision">{t("discover")} <span>↓</span></Link></div>
-        <p className="public-note"><span/> OPEN DIRECTORY · NO REGISTRATION REQUIRED TO EXPLORE</p>
+        <p className="public-note"><span/> {t("publicNote")}</p>
       </div>
       <div className="lux-hero-visual" aria-label="Abstract architectural sculpture representing global connection">
         <div className="lux-visual-glow"/><div className="lux-arc lux-arc-a"/><div className="lux-arc lux-arc-b"/>
@@ -40,17 +40,17 @@ export default function HomePage() {
     </section>
     <section className="lux-marquee"><span>EVERYTHING <i>✳</i> EVERYWHERE <i>✳</i> ONE MARKETPLACE <i>✳</i> EVERYTHING <i>✳</i> EVERYWHERE <i>✳</i> ONE MARKETPLACE</span></section>
     <section className="lux-section" id="vision">
-      <div className="lux-section-head"><div><p className="eyebrow">THE MASU VISION</p><h2>A world of commerce.<br/><em>Without boundaries.</em></h2></div><p>One destination imagined for the full spectrum of legal trade — from a personal item to a global industrial operation.</p></div>
+      <div className="lux-section-head"><div><p className="eyebrow">{t("visionEyebrow")}</p><h2>{t("visionTitle")}<br/><em>{t("visionSub")}</em></h2></div><p>{t("visionBody")}</p></div>
       <div className="lux-highlight-grid">{highlights.map(([n,t,d])=><article key={n}><span>{n} / PRINCIPLE</span><h3>{t}</h3><p>{d}</p></article>)}</div>
     </section>
     <section className="lux-categories" id="categories">
-      <div className="lux-section lux-category-inner"><div className="lux-section-head"><div><p className="eyebrow">A UNIVERSE OF CATEGORIES</p><h2>Small discoveries.<br/><em>Big opportunities.</em></h2></div><p>Explore the proposed category structure — with specialist subcategories for consumer goods, professional assets and entire industries.</p></div>
+      <div className="lux-section lux-category-inner"><div className="lux-section-head"><div><p className="eyebrow">{t("categoriesEyebrow")}</p><h2>{t("categoriesTitle")}<br/><em>{t("categoriesSub")}</em></h2></div><p>{t("categoriesBody")}</p></div>
       <div className="lux-featured-grid">{featured.map(([name,desc,n])=><Link className="lux-featured-card" href="/categories" key={n}><span>{n} / CATEGORY</span><div><h3>{name}</h3><p>{desc}</p></div><b>↗</b></Link>)}</div>
-      <Link href="/categories" className="directory-text-link">View the complete category directory <span>↗</span></Link></div>
+      <Link href="/categories" className="directory-text-link">{t("viewDirectory")} <span>↗</span></Link></div>
     </section>
-    <section className="lux-global" id="global"><div className="lux-global-art"><div className="global-orbit one"/><div className="global-orbit two"/><div className="global-core">M<span>.</span></div><i className="global-node node-one"/><i className="global-node node-two"/><i className="global-node node-three"/></div><div className="lux-global-copy"><p className="eyebrow">DESIGNED FOR A GLOBAL FUTURE</p><h2>Local markets.<br/><em>Worldwide vision.</em></h2><p>MASU is conceived for domestic and international discovery, multiple languages and currencies, and a broad range of participants — individuals, retailers, manufacturers, dealers and companies.</p><div className="lux-pills"><span>C2C</span><span>B2C</span><span>B2B</span><span>C2B</span></div></div></section>
-    <section className="lux-section lux-about" id="about"><div><p className="eyebrow">ABOUT MASU</p><h2>From the everyday<br/>to the <em>extraordinary.</em></h2></div><div><p>MASU — Global Universal Marketplace — is a platform concept built around one ambitious idea: create a place where almost every lawful category of goods, property, services and commercial assets can be discovered.</p><p className="lux-fineprint">The public website presents the MASU concept and proposed roadmap. Marketplace transactions, user accounts, listings and other services are not represented as currently operational.</p></div></section>
-    <section className="lux-cta"><p className="eyebrow">THE BIGGER PICTURE</p><h2>Everything that can be<br/><em>lawfully exchanged.</em></h2><p>Category availability and trading rules would follow the laws and licensing requirements of each country.</p><Link className="button button-light" href="/categories">Explore the category universe <span>↗</span></Link></section>
+    <section className="lux-global" id="global"><div className="lux-global-art"><div className="global-orbit one"/><div className="global-orbit two"/><div className="global-core">M<span>.</span></div><i className="global-node node-one"/><i className="global-node node-two"/><i className="global-node node-three"/></div><div className="lux-global-copy"><p className="eyebrow">{t("globalEyebrow")}</p><h2>{t("globalTitle")}<br/><em>{t("globalSub")}</em></h2><p>{t("globalBody")}</p><div className="lux-pills"><span>C2C</span><span>B2C</span><span>B2B</span><span>C2B</span></div></div></section>
+    <section className="lux-section lux-about" id="about"><div><p className="eyebrow">{t("aboutEyebrow")}</p><h2>{t("aboutTitle")}<br/>to {t("aboutSub")}</h2></div><div><p>{t("aboutBody")}</p><p className="lux-fineprint">{t("roadmap")}</p></div></section>
+    <section className="lux-cta"><p className="eyebrow">{t("ctaEyebrow")}</p><h2>{t("ctaTitle")}<br/><em>{t("ctaSub")}</em></h2><p>{t("ctaBody")}</p><Link className="button button-light" href="/categories">{t("ctaButton")} <span>↗</span></Link></section>
     <footer className="lux-footer"><Link href="/" className="brand">MASU<span>.</span></Link><span>GLOBAL UNIVERSAL MARKETPLACE</span><span>© {new Date().getFullYear()} MASU</span></footer>
   </main>;
 }
