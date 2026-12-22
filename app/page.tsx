@@ -1,3 +1,4 @@
+import Link from "next/link";
 const highlights = [
   ["01","Discover","Explore a universe of goods, services, property and business opportunities."],
   ["02","Compare","Find the right category, market and type of offer in one public directory."],
@@ -15,16 +16,16 @@ const featured = [
 export default function HomePage() {
   return <main>
     <header className="site-header">
-      <a href="/" className="brand" aria-label="MASU home">MASU<span>.</span></a>
-      <nav className="main-nav" aria-label="Main navigation"><a href="#vision">Vision</a><a href="/categories">All categories</a><a href="#global">Global platform</a><a href="#about">About</a></nav>
-      <a className="header-cta" href="/categories">Explore directory <span>↗</span></a>
+      <Link href="/" className="brand" aria-label="MASU home">MASU<span>.</span></Link>
+      <nav className="main-nav" aria-label="Main navigation"><a href="#vision">Vision</Link><Link href="/categories">All categories</Link><a href="#global">Global platform</Link><a href="#about">About</Link></nav>
+      <Link className="header-cta" href="/categories">Explore directory <span>↗</span></Link>
     </header>
     <section className="lux-hero">
       <div className="lux-hero-copy">
         <p className="eyebrow"><span className="eyebrow-dot"/> GLOBAL UNIVERSAL MARKETPLACE</p>
         <h1>Everything.<br/><em>Everywhere.</em><br/>One marketplace.</h1>
         <p className="lux-lead">From everyday personal belongings to entire factories. MASU is a vision for a universal marketplace connecting people, products, services and business opportunities across borders.</p>
-        <div className="hero-actions"><a className="button button-dark" href="/categories">Explore all categories <span>↗</span></a><a className="text-link" href="#vision">Discover the vision <span>↓</span></a></div>
+        <div className="hero-actions"><Link className="button button-dark" href="/categories">Explore all categories <span>↗</span></Link><a className="text-link" href="#vision">Discover the vision <span>↓</span></Link></div>
         <p className="public-note"><span/> OPEN DIRECTORY · NO REGISTRATION REQUIRED TO EXPLORE</p>
       </div>
       <div className="lux-hero-visual" aria-label="Abstract architectural sculpture representing global connection">
@@ -40,12 +41,12 @@ export default function HomePage() {
     </section>
     <section className="lux-categories" id="categories">
       <div className="lux-section lux-category-inner"><div className="lux-section-head"><div><p className="eyebrow">A UNIVERSE OF CATEGORIES</p><h2>Small discoveries.<br/><em>Big opportunities.</em></h2></div><p>Explore the proposed category structure — with specialist subcategories for consumer goods, professional assets and entire industries.</p></div>
-      <div className="lux-featured-grid">{featured.map(([name,desc,n])=><a className="lux-featured-card" href="/categories" key={n}><span>{n} / CATEGORY</span><div><h3>{name}</h3><p>{desc}</p></div><b>↗</b></a>)}</div>
-      <a href="/categories" className="directory-text-link">View the complete category directory <span>↗</span></a></div>
+      <div className="lux-featured-grid">{featured.map(([name,desc,n])=><Link className="lux-featured-card" href="/categories" key={n}><span>{n} / CATEGORY</span><div><h3>{name}</h3><p>{desc}</p></div><b>↗</b></Link>)}</div>
+      <Link href="/categories" className="directory-text-link">View the complete category directory <span>↗</span></Link></div>
     </section>
     <section className="lux-global" id="global"><div className="lux-global-art"><div className="global-orbit one"/><div className="global-orbit two"/><div className="global-core">M<span>.</span></div><i className="global-node node-one"/><i className="global-node node-two"/><i className="global-node node-three"/></div><div className="lux-global-copy"><p className="eyebrow">DESIGNED FOR A GLOBAL FUTURE</p><h2>Local markets.<br/><em>Worldwide vision.</em></h2><p>MASU is conceived for domestic and international discovery, multiple languages and currencies, and a broad range of participants — individuals, retailers, manufacturers, dealers and companies.</p><div className="lux-pills"><span>C2C</span><span>B2C</span><span>B2B</span><span>C2B</span></div></div></section>
     <section className="lux-section lux-about" id="about"><div><p className="eyebrow">ABOUT MASU</p><h2>From the everyday<br/>to the <em>extraordinary.</em></h2></div><div><p>MASU — Global Universal Marketplace — is a platform concept built around one ambitious idea: create a place where almost every lawful category of goods, property, services and commercial assets can be discovered.</p><p className="lux-fineprint">The public website presents the MASU concept and proposed roadmap. Marketplace transactions, user accounts, listings and other services are not represented as currently operational.</p></div></section>
-    <section className="lux-cta"><p className="eyebrow">THE BIGGER PICTURE</p><h2>Everything that can be<br/><em>lawfully exchanged.</em></h2><p>Category availability and trading rules would follow the laws and licensing requirements of each country.</p><a className="button button-light" href="/categories">Explore the category universe <span>↗</span></a></section>
-    <footer className="lux-footer"><a href="/" className="brand">MASU<span>.</span></a><span>GLOBAL UNIVERSAL MARKETPLACE</span><span>© {new Date().getFullYear()} MASU</span></footer>
+    <section className="lux-cta"><p className="eyebrow">THE BIGGER PICTURE</p><h2>Everything that can be<br/><em>lawfully exchanged.</em></h2><p>Category availability and trading rules would follow the laws and licensing requirements of each country.</p><a className="button button-light" href="/categories">Explore the category universe <span>↗</span></Link></section>
+    <footer className="lux-footer"><Link href="/" className="brand">MASU<span>.</span></Link><span>GLOBAL UNIVERSAL MARKETPLACE</span><span>© {new Date().getFullYear()} MASU</span></footer>
   </main>;
 }
