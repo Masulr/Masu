@@ -18,7 +18,7 @@ export default function HomePage() {
   return <main>
     <header className="site-header">
       <Link href="/" className="brand" aria-label="MASU home">MASU<span>.</span></Link>
-      <nav className="main-nav" aria-label="Main navigation"><Link href="#vision">{t("vision")}</Link><Link href="/categories">{t("categories")}</Link><Link href="#global">{t("global")}</Link><Link href="#about">{t("about")}</Link></nav>
+      <nav className="main-nav" aria-label="Main navigation"><Link href="#vision">{t("vision")}</Link><Link href="/categories">{t("categories")}</Link><Link href="/listings">{t("navListings")}</Link><Link href="/sell">{t("navSell")}</Link><Link href="#global">{t("global")}</Link><Link href="#about">{t("about")}</Link></nav>
       <div className="header-tools"><LanguageSwitcher/><Link className="header-cta" href="/categories">{t("explore")} <span>↗</span></Link></div>
     </header>
     <section className="lux-hero">
