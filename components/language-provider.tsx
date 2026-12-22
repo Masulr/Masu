@@ -29,6 +29,7 @@ const messages: Record<LanguageCode, Record<string, string>> = {
 const pageMessages: Record<LanguageCode, Record<string, string>> = {
   "en": {
     "catEyebrow": "THE MASU CATEGORY UNIVERSE",
+    "categoryLabel": "CATEGORY",
     "catHero": "Everything that can be.",
     "catHero2": "One place to explore.",
     "catIntro": "From a personal item to an entire industrial enterprise. Browse the proposed global category structure — publicly, without creating an account.",
@@ -106,6 +107,7 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
   },
   "ru": {
     "catEyebrow": "ВСЕЛЕННАЯ КАТЕГОРИЙ MASU",
+    "categoryLabel": "КАТЕГОРИЯ",
     "catHero": "Всё, что может существовать.",
     "catHero2": "В одном каталоге.",
     "catIntro": "От личной вещи до целого промышленного предприятия. Изучайте предлагаемую глобальную структуру категорий открыто, без регистрации.",
@@ -183,6 +185,7 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
   },
   "ar": {
     "catEyebrow": "عالم فئات MASU",
+    "categoryLabel": "الفئة",
     "catHero": "كل ما يمكن تداوله.",
     "catHero2": "في دليل واحد.",
     "catIntro": "من غرض شخصي إلى منشأة صناعية كاملة. تصفح هيكل الفئات العالمي المقترح علنًا دون إنشاء حساب.",
@@ -260,6 +263,7 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
   },
   "zh": {
     "catEyebrow": "MASU 类别全景",
+    "categoryLabel": "类别",
     "catHero": "一切合法可交易的事物。",
     "catHero2": "尽在一个目录。",
     "catIntro": "从个人物品到完整工业企业。无需注册，即可公开浏览拟议的全球类别结构。",
@@ -337,6 +341,7 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
   },
   "es": {
     "catEyebrow": "UNIVERSO DE CATEGORÍAS MASU",
+    "categoryLabel": "CATEGORÍA",
     "catHero": "Todo lo que puede comerciarse.",
     "catHero2": "En un solo directorio.",
     "catIntro": "Desde un objeto personal hasta una empresa industrial completa. Explora públicamente la estructura global propuesta, sin crear una cuenta.",
@@ -414,6 +419,7 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
   },
   "fr": {
     "catEyebrow": "UNIVERS DES CATÉGORIES MASU",
+    "categoryLabel": "CATÉGORIE",
     "catHero": "Tout ce qui peut être échangé.",
     "catHero2": "Dans un seul répertoire.",
     "catIntro": "D’un objet personnel à une entreprise industrielle entière. Parcourez publiquement la structure mondiale proposée, sans créer de compte.",
@@ -491,6 +497,7 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
   },
   "de": {
     "catEyebrow": "DAS MASU-KATEGORIENUNIVERSUM",
+    "categoryLabel": "KATEGORIE",
     "catHero": "Alles, was rechtmäßig handelbar ist.",
     "catHero2": "In einem Verzeichnis.",
     "catIntro": "Vom persönlichen Gegenstand bis zum gesamten Industrieunternehmen. Entdecken Sie die geplante globale Kategorienstruktur öffentlich und ohne Konto.",
@@ -568,6 +575,7 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
   },
   "tr": {
     "catEyebrow": "MASU KATEGORİ EVRENİ",
+    "categoryLabel": "KATEGORİ",
     "catHero": "Yasal olarak takas edilebilen her şey.",
     "catHero2": "Tek bir katalogda.",
     "catIntro": "Kişisel bir eşyadan komple bir sanayi işletmesine kadar. Önerilen küresel kategori yapısını hesap oluşturmadan herkese açık şekilde inceleyin.",
