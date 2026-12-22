@@ -28,6 +28,8 @@ const messages: Record<LanguageCode, Record<string, string>> = {
 
 const pageMessages: Record<LanguageCode, Record<string, string>> = {
   "en": {
+    "navListings": "Listings",
+    "navSell": "For sellers",
     "catEyebrow": "THE MASU CATEGORY UNIVERSE",
     "categoryLabel": "CATEGORY",
     "catHero": "Everything that can be.",
@@ -106,6 +108,8 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "GLOBAL UNIVERSAL MARKETPLACE"
   },
   "ru": {
+    "navListings": "Объявления",
+    "navSell": "Продавцам",
     "catEyebrow": "ВСЕЛЕННАЯ КАТЕГОРИЙ MASU",
     "categoryLabel": "КАТЕГОРИЯ",
     "catHero": "Всё, что может существовать.",
@@ -184,6 +188,8 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "ГЛОБАЛЬНАЯ УНИВЕРСАЛЬНАЯ ТОРГОВАЯ ПЛОЩАДКА"
   },
   "ar": {
+    "navListings": "الإعلانات",
+    "navSell": "للبائعين",
     "catEyebrow": "عالم فئات MASU",
     "categoryLabel": "الفئة",
     "catHero": "كل ما يمكن تداوله.",
@@ -262,6 +268,8 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "السوق العالمي الشامل"
   },
   "zh": {
+    "navListings": "商品信息",
+    "navSell": "面向卖家",
     "catEyebrow": "MASU 类别全景",
     "categoryLabel": "类别",
     "catHero": "一切合法可交易的事物。",
@@ -340,6 +348,8 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "全球综合市场"
   },
   "es": {
+    "navListings": "Anuncios",
+    "navSell": "Para vendedores",
     "catEyebrow": "UNIVERSO DE CATEGORÍAS MASU",
     "categoryLabel": "CATEGORÍA",
     "catHero": "Todo lo que puede comerciarse.",
@@ -418,6 +428,8 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "MERCADO UNIVERSAL GLOBAL"
   },
   "fr": {
+    "navListings": "Annonces",
+    "navSell": "Pour les vendeurs",
     "catEyebrow": "UNIVERS DES CATÉGORIES MASU",
     "categoryLabel": "CATÉGORIE",
     "catHero": "Tout ce qui peut être échangé.",
@@ -496,6 +508,8 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "PLACE DE MARCHÉ UNIVERSELLE MONDIALE"
   },
   "de": {
+    "navListings": "Angebote",
+    "navSell": "Für Verkäufer",
     "catEyebrow": "DAS MASU-KATEGORIENUNIVERSUM",
     "categoryLabel": "KATEGORIE",
     "catHero": "Alles, was rechtmäßig handelbar ist.",
@@ -574,6 +588,8 @@ const pageMessages: Record<LanguageCode, Record<string, string>> = {
     "globalTag": "GLOBALER UNIVERSALMARKTPLATZ"
   },
   "tr": {
+    "navListings": "İlanlar",
+    "navSell": "Satıcılar için",
     "catEyebrow": "MASU KATEGORİ EVRENİ",
     "categoryLabel": "KATEGORİ",
     "catHero": "Yasal olarak takas edilebilen her şey.",
